@@ -1,14 +1,4 @@
 plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
+    id("com.android.application") version "8.7.3" apply false
+    id("org.jetbrains.kotlin.android") version "2.0.21" apply false
 }
-android {
-    namespace = "com.example.jarvis"
-    compileSdk = 35
-    defaultConfig {
-        applicationId = "com.example.jarvis"
-        minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "0.1"
-    }
